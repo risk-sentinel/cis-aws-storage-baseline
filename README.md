@@ -230,7 +230,8 @@ Copying what cinc-auditor already wrote loses nothing.
 **Do not reach for `hdf convert --to hdf@2`.** The `hdf@N` namespace was
 renumbered between hdf-libs 3.4.1 and 3.5.1 — on 3.4.1 it emits `baselines[]`,
 on 3.5.1 `profiles[]` — so a pipeline pinned to it silently changes artifact
-across an image bump.
+across an image bump. From 3.8.0 there is no `hdf@1` schema at all: `--to hdf@1`
+produces the same document as `--to hdf@2`.
 
 ### Three gates, each of which has failed silently in this estate
 
